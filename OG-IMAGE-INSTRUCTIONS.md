@@ -36,7 +36,7 @@ Upload or paste the HTML from `og-image.html` and set dimensions to 1200x630px.
 ## Current Setup
 
 The meta tags in `index.html` are already configured to use:
-- Image: `https://bakingday.mitchleonard.com/images/og-image.png`
+- Image: `https://2025bakingday.mitchleonard.com/images/og-image.png`
 - Title: "Annual Christmas Baking Day"
 - Description: "Join us for a day of flour, frosting, and festive chaos!"
 
